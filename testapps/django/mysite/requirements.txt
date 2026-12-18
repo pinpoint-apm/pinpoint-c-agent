@@ -1,4 +1,4 @@
-Django==4.1.13
+Django==5.2.20
 mysqlclient
 requests
 psycopg2-binary
